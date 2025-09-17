@@ -38,7 +38,7 @@ Memory: Maintains conversation history for a smooth chat experience.
 
 **Text Embeddings & Retrieval:** LangChain + HuggingFace Embeddings + FAISS
 
-**Language Model:** HuggingFace google/flan-t5-base (or flan-t5-large for better accuracy)
+**Language Model:** HuggingFace google/flan-t5-base
 
 **Memory Management:** LangChain ConversationBufferMemory
 
